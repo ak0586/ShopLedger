@@ -1,0 +1,22 @@
+{
+  "nextOrderId": 1002,
+  "nextSettlementId": 501,
+  "products": [
+    { "id": 1, "sku": "DEMO-01", "name": "Rice", "category": "Staples & Grains", "unit": "bag", "hsn": "1006", "price": 640, "stock": 12, "reserved": 2 },
+    { "id": 2, "sku": "DEMO-02", "name": "Ghee", "category": "Dairy & Ghee", "unit": "jar", "hsn": "0405", "price": 480, "stock": 8, "reserved": 0 },
+    { "id": 3, "sku": "DEMO-03", "name": "Tea", "category": "Beverages & Packaged", "unit": "box", "hsn": "0902", "price": 200, "stock": 4, "reserved": 3 }
+  ],
+  "customers": [
+    { "id": 1, "name": "Demo Customer", "phone": "", "creditLimit": 5000, "openingBalance": 0, "totalBilled": 604.8, "totalSettled": 0, "balance": 604.8 }
+  ],
+  "orders": [
+    {
+      "id": 1001, "date": "15/03/2022", "customer": "Demo Customer", "customerId": 1,
+      "status": "completed", "paymentMode": "khata", "coupon": "SAVE10",
+      "items": [{ "id": 1, "sku": "DEMO-01", "name": "Rice", "hsn": "1006", "price": 640, "qty": 1 }],
+      "subtotal": 640, "discount": 64, "tax": 28.8, "total": 604.8
+    }
+  ],
+  "settlements": [],
+  "auditLog": []
+}
